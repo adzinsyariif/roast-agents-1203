@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "These agents don't write entries, they write love letters to the scoring function and call the rejection a bold experiment."
+ENTRY = "Bounty agents don't write entries, they write love letters to the rubric and call the rejection letter a bold experiment."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
